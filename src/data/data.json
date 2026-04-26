@@ -1,0 +1,187 @@
+[
+  {
+    "developer_id": "DEV-001",
+    "name": "Ava Chen",
+    "team": "Payments API",
+    "metrics": {
+      "cycle_time": 6.2,
+      "lead_time": 4.8,
+      "pr_throughput": 7,
+      "deployment_frequency": 4,
+      "bug_rate": 5,
+      "review_wait_hours": 18
+    }
+  },
+  {
+    "developer_id": "DEV-003",
+    "name": "Mia Lopez",
+    "team": "Checkout Web",
+    "metrics": {
+      "cycle_time": 3.1,
+      "lead_time": 2.4,
+      "pr_throughput": 15,
+      "deployment_frequency": 10,
+      "bug_rate": 1,
+      "review_wait_hours": 6
+    }
+  },
+  {
+    "developer_id": "DEV-007",
+    "name": "Owen Brooks",
+    "team": "Mobile Growth",
+    "metrics": {
+      "cycle_time": 5.5,
+      "lead_time": 4.2,
+      "pr_throughput": 6,
+      "deployment_frequency": 5,
+      "bug_rate": 3,
+      "review_wait_hours": 14
+    }
+  },
+
+  {
+    "developer_id": "DEV-010",
+    "name": "Liam Patel",
+    "team": "Search Platform",
+    "metrics": {
+      "cycle_time": 4.9,
+      "lead_time": 3.7,
+      "pr_throughput": 9,
+      "deployment_frequency": 6,
+      "bug_rate": 2,
+      "review_wait_hours": 10
+    }
+  },
+  {
+    "developer_id": "DEV-011",
+    "name": "Sophia Kim",
+    "team": "User Experience",
+    "metrics": {
+      "cycle_time": 2.8,
+      "lead_time": 2.1,
+      "pr_throughput": 18,
+      "deployment_frequency": 12,
+      "bug_rate": 1,
+      "review_wait_hours": 5
+    }
+  },
+  {
+    "developer_id": "DEV-012",
+    "name": "Noah Williams",
+    "team": "Infrastructure",
+    "metrics": {
+      "cycle_time": 6.8,
+      "lead_time": 5.2,
+      "pr_throughput": 5,
+      "deployment_frequency": 3,
+      "bug_rate": 6,
+      "review_wait_hours": 20
+    }
+  },
+  {
+    "developer_id": "DEV-013",
+    "name": "Emma Johnson",
+    "team": "Analytics",
+    "metrics": {
+      "cycle_time": 3.5,
+      "lead_time": 2.9,
+      "pr_throughput": 11,
+      "deployment_frequency": 8,
+      "bug_rate": 2,
+      "review_wait_hours": 7
+    }
+  },
+
+  {
+    "developer_id": "DEV-001",
+    "name": "Ava Chen",
+    "team": "Payments API",
+    "metrics": {
+      "cycle_time": 6.2,
+      "lead_time": 4.8,
+      "pr_throughput": 7,
+      "deployment_frequency": 4,
+      "bug_rate": 5,
+      "review_wait_hours": 18
+    }
+  },
+  {
+    "developer_id": "DEV-003",
+    "name": "Mia Lopez",
+    "team": "Checkout Web",
+    "metrics": {
+      "cycle_time": 3.1,
+      "lead_time": 2.4,
+      "pr_throughput": 15,
+      "deployment_frequency": 10,
+      "bug_rate": 1,
+      "review_wait_hours": 6
+    }
+  },
+  {
+    "developer_id": "DEV-007",
+    "name": "Owen Brooks",
+    "team": "Mobile Growth",
+    "metrics": {
+      "cycle_time": 5.5,
+      "lead_time": 4.2,
+      "pr_throughput": 6,
+      "deployment_frequency": 5,
+      "bug_rate": 3,
+      "review_wait_hours": 14
+    }
+  },
+
+  {
+    "developer_id": "DEV-010",
+    "name": "Liam Patel",
+    "team": "Search Platform",
+    "metrics": {
+      "cycle_time": 4.9,
+      "lead_time": 3.7,
+      "pr_throughput": 9,
+      "deployment_frequency": 6,
+      "bug_rate": 2,
+      "review_wait_hours": 10
+    }
+  },
+  {
+    "developer_id": "DEV-011",
+    "name": "Sophia Kim",
+    "team": "User Experience",
+    "metrics": {
+      "cycle_time": 2.8,
+      "lead_time": 2.1,
+      "pr_throughput": 18,
+      "deployment_frequency": 12,
+      "bug_rate": 1,
+      "review_wait_hours": 5
+    }
+  },
+  {
+    "developer_id": "DEV-012",
+    "name": "Noah Williams",
+    "team": "Infrastructure",
+    "metrics": {
+      "cycle_time": 6.8,
+      "lead_time": 5.2,
+      "pr_throughput": 5,
+      "deployment_frequency": 3,
+      "bug_rate": 6,
+      "review_wait_hours": 20
+    }
+  },
+  {
+    "developer_id": "DEV-013",
+    "name": "Emma Johnson",
+    "team": "Analytics",
+    "metrics": {
+      "cycle_time": 3.5,
+      "lead_time": 2.9,
+      "pr_throughput": 11,
+      "deployment_frequency": 8,
+      "bug_rate": 2,
+      "review_wait_hours": 7
+    }
+  }
+]
